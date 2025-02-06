@@ -50,23 +50,23 @@ Administration is a special page accessible to users with the "Administrator" ro
 (page design under construction, check back soon)
 
 
-## FAQ 
+## Frequently Asked Questions (FAQ)
 
 ### Q: How do I check out an item from the catalog?
 A: Checking out an item from the catalog is easy. On the Dashboard, you are presented with all items that are present in the catalog. After locating the item that you want (either manually or by searching/filtering), click the item to open the Item View. From there, if the item is available and not currently checked out, you are presented with the option of checking out the item. Once checked out, you can navigate to your User Profile and verify that the item is checked out. Currently, there is not a limit to how many items a user can check out at a time.
 
 ### Q: What happens if I lose or damage an item I checked out?
 
-If you lose or damage an item you’ve checked out, you should report it to a database administrator as soon as possible. Administrators have special tools to mark the item as lost or damaged, which will update its status in the catalog and make it unavailable for future checkouts. This helps maintain the accuracy of the inventory and ensures other users know the item is no longer accessible.
+A: If you lose or damage an item you’ve checked out, you should report it to a database administrator as soon as possible. Administrators have special tools to mark the item as lost or damaged, which will update its status in the catalog and make it unavailable for future checkouts. This helps maintain the accuracy of the inventory and ensures other users know the item is no longer accessible.
 
 ### Q: How do I add a new item to the catalog?
 
-To add a new item to the catalog, you must have the Cataloger role. If you have this role, you can access the Intake page from the side navigation menu. On the Intake page, you’ll select the type of item you want to add and fill in the required details (e.g., name, description, tags, etc.). Once the item is added, it will appear in the catalog and be available for checkout by default. If you don’t have the Cataloger role, you’ll need to contact an administrator to request it.
+A: To add a new item to the catalog, you must have the Cataloger role. If you have this role, you can access the Intake page from the side navigation menu. On the Intake page, you’ll select the type of item you want to add and fill in the required details (e.g., name, description, tags, etc.). Once the item is added, it will appear in the catalog and be available for checkout by default. If you don’t have the Cataloger role, you’ll need to contact an administrator to request it.
 
 ### Q: Can I see a history of items I’ve checked out in the past?
 
-Currently, STIMS does not support viewing a history of items you’ve checked out in the past. You can only see the items you currently have checked out on your Profile page.
+A: Currently, STIMS does not support viewing a history of items you’ve checked out in the past. You can only see the items you currently have checked out on your Profile page.
 
 ### Q: What should I do if I forget my password or can’t log in?
 
-If you forget your password or are unable to log in, you’ll need to contact a database administrator for assistance. Administrators can reset your password and provide you with temporary login credentials. Unfortunately, there is no self-service password reset option at this time.
+A: If you forget your password or are unable to log in, you’ll need to contact a database administrator for assistance. Administrators can reset your password and provide you with temporary login credentials. Unfortunately, there is no self-service password reset option at this time.
