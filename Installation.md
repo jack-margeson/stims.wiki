@@ -1,5 +1,11 @@
+# STIMS Installation 
+
+## For users
+
 Streamlined installation script and Docker container setups coming soon.
 
+
+## For developers
 
 For developers--the STIMS project is organized in a monorepo (the one you're viewing right now). To get a working local build:
 - Angular, frontend - port 4200) 
