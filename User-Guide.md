@@ -41,13 +41,13 @@ Your profile can be accessed from both the sidebar navigation menu or by clickin
 ### Intake
 Intake is a special page accessible to users with the "Cataloger" role. On this page, a user may add an item to the catalog by first choosing the type of item that they'd like to add and then filling in the required details depending on the item type. Once the item is added, it will appear in the catalog view and will be available for checkout (by default). 
 
-(page design under construction, check back soon)
+![image](https://github.com/user-attachments/assets/d9777c1a-01e7-4fb9-89e9-7c4733d31471)
 
 ### Administration
 
-Administration is a special page accessible to users with the "Administrator" role. On this page, several functions and options are available for use by database administrators only. In addition to these is the Role Management function, in which Administrators are able to assign user roles to other users, such as "Cataloger". 
+Administration is a special page accessible to users with the "Administrator" role. On this page, several functions and options are available for use by database administrators only. In addition to these is the Role Management function, in which Administrators are able to assign user roles to other users, such as "Cataloger". More functions and system customization will be available here soon.
 
-(page design under construction, check back soon)
+![image](https://github.com/user-attachments/assets/5fcd564a-ff76-4829-8218-4737f3d2446e)
 
 
 ## Frequently Asked Questions (FAQ)
